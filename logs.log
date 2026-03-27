@@ -1,0 +1,126 @@
+2026-03-27 06:40:29,503 | INFO | Game list: ['simple_game-v1']
+2026-03-27 06:40:29,506 | INFO | Successfully fetched 1 environment(s) from API
+2026-03-27 06:40:29,520 | INFO | Created new scorecard: 12dc664c-09a7-487f-af40-16f4a93083ca
+2026-03-27 06:40:29,535 | INFO | Successfully fetched metadata for game simple_game
+2026-03-27 06:40:29,556 | INFO | Successfully reset game simple_game-v1, guid=f77434e6-a3dd-4856-8eeb-6a89905ceff6, scorecard_id=12dc664c-09a7-487f-af40-16f4a93083ca
+2026-03-27 06:40:29,557 | INFO | created new recording for bfs_agent.200 into recordings\bfs_agent.200.695d35a2-669e-420f-beb7-838fd6628079.recording.jsonl
+2026-03-27 06:40:29,566 | INFO | simple_game-v1 - ACTION2: count 0, levels completed 0, avg fps 0.0)
+2026-03-27 06:40:29,583 | INFO | simple_game-v1 - ACTION2: count 1, levels completed 0, avg fps 10.0)
+2026-03-27 06:40:29,599 | INFO | simple_game-v1 - ACTION2: count 2, levels completed 0, avg fps 20.0)
+2026-03-27 06:40:29,615 | INFO | simple_game-v1 - ACTION2: count 3, levels completed 0, avg fps 30.0)
+2026-03-27 06:40:29,631 | INFO | simple_game-v1 - ACTION2: count 4, levels completed 0, avg fps 40.0)
+2026-03-27 06:40:29,647 | INFO | simple_game-v1 - ACTION2: count 5, levels completed 0, avg fps 50.0)
+2026-03-27 06:40:29,664 | INFO | simple_game-v1 - ACTION2: count 6, levels completed 0, avg fps 60.0)
+2026-03-27 06:40:29,680 | INFO | simple_game-v1 - ACTION2: count 7, levels completed 0, avg fps 58.33)
+2026-03-27 06:40:29,697 | INFO | simple_game-v1 - ACTION2: count 8, levels completed 0, avg fps 57.14)
+2026-03-27 06:40:29,714 | INFO | simple_game-v1 - ACTION2: count 9, levels completed 0, avg fps 60.0)
+2026-03-27 06:40:29,731 | INFO | simple_game-v1 - ACTION4: count 10, levels completed 0, avg fps 58.82)
+2026-03-27 06:40:29,748 | INFO | simple_game-v1 - ACTION4: count 11, levels completed 0, avg fps 57.89)
+2026-03-27 06:40:29,764 | INFO | simple_game-v1 - ACTION4: count 12, levels completed 0, avg fps 60.0)
+2026-03-27 06:40:29,782 | INFO | simple_game-v1 - ACTION4: count 13, levels completed 0, avg fps 59.09)
+2026-03-27 06:40:29,798 | INFO | simple_game-v1 - ACTION4: count 14, levels completed 0, avg fps 58.33)
+2026-03-27 06:40:29,814 | INFO | simple_game-v1 - ACTION4: count 15, levels completed 0, avg fps 60.0)
+2026-03-27 06:40:29,835 | INFO | simple_game-v1 - ACTION4: count 16, levels completed 0, avg fps 59.26)
+2026-03-27 06:40:29,854 | INFO | simple_game-v1 - ACTION4: count 17, levels completed 0, avg fps 58.62)
+2026-03-27 06:40:29,871 | INFO | simple_game-v1 - ACTION4: count 18, levels completed 0, avg fps 58.06)
+2026-03-27 06:40:29,887 | INFO | simple_game-v1 - ACTION4: count 19, levels completed 0, avg fps 57.58)
+2026-03-27 06:40:29,887 | INFO | recording for bfs_agent.200 is available in recordings\bfs_agent.200.695d35a2-669e-420f-beb7-838fd6628079.recording.jsonl
+2026-03-27 06:40:29,888 | INFO | Finishing: agent took 20 actions, took 0.33 seconds (60.61 average fps)
+2026-03-27 06:40:29,890 | INFO | Closed scorecard: 12dc664c-09a7-487f-af40-16f4a93083ca
+2026-03-27 06:40:29,891 | INFO | --- FINAL SCORECARD REPORT ---
+2026-03-27 06:40:29,891 | INFO | {
+  "source_url": null,
+  "tags": [
+    "agent",
+    "bfsagent"
+  ],
+  "opaque": null,
+  "card_id": "12dc664c-09a7-487f-af40-16f4a93083ca",
+  "api_key": null,
+  "score": 0.0,
+  "environments": [
+    {
+      "id": "simple_game-v1",
+      "runs": [
+        {
+          "id": null,
+          "guid": "34f87c11-521f-4fcd-924f-2e9bfed7f573",
+          "score": 0.0,
+          "levels_completed": 0,
+          "actions": 20,
+          "resets": 0,
+          "state": "WIN",
+          "completed": true,
+          "level_scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "level_actions": [
+            20,
+            0,
+            0,
+            0
+          ],
+          "level_baseline_actions": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "number_of_levels": null,
+          "number_of_environments": 0,
+          "message": null
+        }
+      ],
+      "score": 0.0,
+      "actions": 20,
+      "levels_completed": 0,
+      "completed": true,
+      "level_count": 4,
+      "resets": 0
+    }
+  ],
+  "tags_scores": [
+    {
+      "id": "testing",
+      "guid": null,
+      "score": 0.0,
+      "levels_completed": 0,
+      "actions": 20,
+      "resets": null,
+      "state": null,
+      "completed": null,
+      "level_scores": null,
+      "level_actions": null,
+      "level_baseline_actions": null,
+      "number_of_levels": 4,
+      "number_of_environments": 1,
+      "message": null
+    },
+    {
+      "id": "simple",
+      "guid": null,
+      "score": 0.0,
+      "levels_completed": 0,
+      "actions": 20,
+      "resets": null,
+      "state": null,
+      "completed": null,
+      "level_scores": null,
+      "level_actions": null,
+      "level_baseline_actions": null,
+      "number_of_levels": 4,
+      "number_of_environments": 1,
+      "message": null
+    }
+  ],
+  "competition_mode": false,
+  "total_environments_completed": 1,
+  "total_environments": 1,
+  "total_levels_completed": 0,
+  "total_levels": 4,
+  "total_actions": 20
+}
+2026-03-27 06:40:29,891 | INFO | View your scorecard online: http://127.0.0.1:8001/scorecards/12dc664c-09a7-487f-af40-16f4a93083ca
